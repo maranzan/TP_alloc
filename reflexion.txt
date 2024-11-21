@@ -1,0 +1,22 @@
+
+On ecrit au debut de chaque zone libre la taille de cette zone
+x est la taille demandé par l'utilisateur
+C caractere qui indique une zone libre
+
+Algorithme global premiere impression :
+
+mem_alloc(int x):
+
+    adr* zone1 = debut de la memoire a gerer
+    int taille_mem = taille de la zone memoire a gerer
+
+    pour i de (zone1) a (zone1 + taille_mem) :
+        si zone[i]=C && zone1[i+1] > x :
+            int taille_zone = zone1[i+1]
+            zone[i]=O                                          //indique que la zone n'est plus libre
+            allouer une memoire de taille x au debut de zone1
+            ecrire C-> zone1[i+x]
+            ecrire taille_zone1 -> zone1[i+1+x]
+            return zone1 + i;                                   //adresse de la zone allouée
+        
+            
