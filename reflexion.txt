@@ -18,5 +18,8 @@ mem_alloc(int x):
             ecrire C-> zone1[i+x]
             ecrire taille_zone1 -> zone1[i+1+x]
             return zone1 + i;                                   //adresse de la zone allouée
+            
+            
+            tests :
         
             
